@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-blush-100: #FFCDB2;
+  --color-blush-200: #FFB4A2;
+  --color-blush-300: #E5989B;
+  --color-blush-400: #B5838D;
+  --color-blush-500: #6D6875;
+
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+}
